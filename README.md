@@ -44,25 +44,25 @@
 
 <table>
 <tr>
-<td width="34%" align="center" valign="middle"><img src="assets/antunesflix-intro.jpg" alt="AntunesFlix intro" width="100%"></td>
+<td width="34%" align="center" valign="middle"><img src="assets/antunesflix-intro.jpg" alt="AWflix intro" width="100%"></td>
 <td width="66%" valign="top">
 
-### AntunesPlayer
-An **IPTV player** for Android phones, **Google TV**, Windows and the web, with **AntunesFlix** inside: films and series organised by genre like a streaming service (comedy, romance, Christmas and more), a TV guide, catch-up, favourites in your order and Google sign-in to sync everything. Bring your own Xtream login or M3U list.
+### AWplayer
+An **IPTV player** (formerly AntunesPlayer) for Android phones, **Google TV** and the web, with **AWflix** inside: films and series organised like a streaming service, with a Top 10, a row per genre, My list, Continue watching and a next-episode countdown. Live TV has a guide grid with catch-up, number zapping and favourites in your own order. Bring your own Xtream login or M3U list.
 
-Up to six **profiles** per account (with a kids profile), **multi-screen** with 2 or 4 channels at once, **scheduled recordings** that run in the background on Android, a **games agenda** built from the TV guide, **voice search** with the TV remote's microphone, and a live stream that adapts its buffer when a busy server keeps stopping.
+**Subtitles in every film and series**, found online in your languages and switched on by themselves, matched to the video's version (720p, 1080p, 4K). In a series the choice carries over to the next episodes. Google sign-in keeps playlists, favourites and progress in sync, and a TV signs in with a short code from the phone.
 
 `JavaScript` `hls.js` `mpegts.js` `Capacitor` `Electron` `Java` `Firebase` `Android TV`
 
 [![Download](https://img.shields.io/badge/Download-APK-2ea043?style=flat-square&logo=android&logoColor=white)](https://github.com/JoaoAntunesss/AntunesPlayer/releases/latest)
-[![Try it](https://img.shields.io/badge/Try_it-online-2fd8ff?style=flat-square&logo=googlechrome&logoColor=white)](https://joaoantunesss.github.io/AntunesPlayer/)
+[![Try it](https://img.shields.io/badge/Try_it-online-2fd8ff?style=flat-square&logo=googlechrome&logoColor=white)](https://player.awdigital.pt/)
 [![Code](https://img.shields.io/badge/View-code-181717?style=flat-square&logo=github)](https://github.com/JoaoAntunesss/AntunesPlayer)
 
 </td>
 </tr>
 </table>
 
-<p align="center"><img src="assets/ap-1-menu.png" alt="AntunesPlayer main menu" width="28%"> <img src="assets/ap-3-flix.png" alt="AntunesFlix home" width="28%"> <img src="assets/ap-2-live.png" alt="Live TV list" width="28%"></p>
+<p align="center"><img src="assets/ap-1-menu.png" alt="AWplayer main menu" width="28%"> <img src="assets/ap-3-flix.png" alt="AWflix home" width="28%"> <img src="assets/ap-2-live.png" alt="Live TV list" width="28%"></p>
 
 <table>
 <tr>
@@ -89,11 +89,11 @@ Turns an ad-filled **TCL Google TV** into a clean **Apple TV-style** home screen
 <table>
 <tr>
 <td width="33%" valign="top" align="center">
-<img src="assets/ledgerly-mobile.png" alt="Ledgerly on a phone" height="300"><br>
+<img src="assets/ledgerly-mobile.png" alt="Onyx on a phone" height="300"><br>
 
-**[Ledgerly](https://github.com/JoaoAntunesss/ledgerly)**<br>
-<sub>Money manager for home and small business: bills, subscriptions, loans, invoices and VAT. Private, with encrypted sync.</sub><br><br>
-<a href="https://joaoantunesss.github.io/ledgerly/"><img src="https://img.shields.io/badge/Try_it-online-a65f1e?style=flat-square" alt="Try Ledgerly"></a>
+**[Onyx](https://github.com/JoaoAntunesss/ledgerly)**<br>
+<sub>Money manager for home and small business (formerly Ledgerly). Snap any invoice: the Portuguese tax QR code is read on the device and AI fills in the rest. Bills to pay, IRS deductions, warranties, subscriptions and loans. Local-first, with encrypted family sync.</sub><br><br>
+<a href="https://joaoantunesss.github.io/ledgerly/"><img src="https://img.shields.io/badge/Try_it-online-a65f1e?style=flat-square" alt="Try Onyx"></a>
 
 </td>
 <td width="33%" valign="top" align="center">
@@ -117,7 +117,7 @@ Turns an ad-filled **TCL Google TV** into a clean **Apple TV-style** home screen
 <td colspan="3" valign="top">
 
 **[Freezer](https://github.com/JoaoAntunesss/Freezer)**<br>
-<sub>Shared stock for the freezer, fridge and pantry, in Kotlin and Jetpack Compose with Firebase: expiry alerts, barcode scanning, items added by voice, shopping lists filled in from a photo of the receipt with AI, monthly menus and spending. Updates itself from inside the app.</sub><br><br>
+<sub>Shared stock for the freezer, fridge and pantry, in Kotlin and Jetpack Compose with Firebase: expiry alerts, barcode scanning, items added by voice, shopping lists filled in from a photo of the receipt with AI, monthly menus and spending. Freezers and fridges are drawn with their baskets and shelves, and AI suggests recipes with what you already have, starting with what expires first. Updates itself from inside the app.</sub><br><br>
 <a href="https://github.com/JoaoAntunesss/Freezer/releases/latest"><img src="https://img.shields.io/badge/Download-APK-2ea043?style=flat-square&logo=android&logoColor=white" alt="Download Freezer"></a>
 
 </td>
@@ -132,7 +132,7 @@ Turns an ad-filled **TCL Google TV** into a clean **Apple TV-style** home screen
 <img src="https://raw.githubusercontent.com/JoaoAntunesss/template-studio/main/docs/site.png" alt="Template Studio booking site" width="100%">
 
 **[Template Studio](https://github.com/JoaoAntunesss/template-studio)**<br>
-<sub>Booking website for beauty salons: next free slot in real time, booking in three steps, a management panel and WhatsApp notices. Already running for a real salon.</sub>
+<sub>Booking website for beauty salons: next free slot in real time, booking in three steps, a management panel and Telegram notices. Already running for real clients.</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -149,8 +149,8 @@ Turns an ad-filled **TCL Google TV** into a clean **Apple TV-style** home screen
 <img src="https://raw.githubusercontent.com/JoaoAntunesss/JoaoAntunesss/main/assets/aw-site.jpg" alt="AW web studio, about me section" width="49%" align="right">
 
 **[AW](https://github.com/JoaoAntunesss/aw)**<br>
-<sub>My small web studio for restaurants, beauty salons, babysitters and tutors: careful, fast and accessible sites that I build and maintain, with maintenance plans, payments the client chooses, and a portfolio with live demos.</sub>
-<a href="https://joaoantunesss.github.io/aw/">See the studio</a>
+<sub>My small web studio for beauty salons, photographers, restaurants and other local businesses: careful, fast and accessible sites that I build and maintain. Clients follow their project in a client area with chat, documents and online payment, and maintenance is optional. Live client sites: <a href="https://beautystudio.pt">beautystudio.pt</a> and <a href="https://inesdigitalstudio.pt">inesdigitalstudio.pt</a>.</sub>
+<a href="https://awdigital.pt/">See the studio</a>
 
 </td>
 </tr>
