@@ -124,6 +124,37 @@ Turns an ad-filled **TCL Google TV** into a clean **Apple TV-style** home screen
 </tr>
 </table>
 
+<h2 align="center">Screenshots</h2>
+
+<p align="center"><b><a href="https://awdigital.pt/awplayer/">AWplayer</a></b> · phone and Google TV</p>
+<p align="center"><img src="assets/screens/awplayer-home.webp" width="15%" alt="AWplayer home"> <img src="assets/screens/awplayer-flix.webp" width="15%" alt="AWflix"> <img src="assets/screens/awplayer-detail.webp" width="15%" alt="Series page"> <img src="assets/screens/awplayer-tv-guide.webp" width="25%" alt="TV guide on Google TV"> <img src="assets/screens/awplayer-tv-multi.webp" width="25%" alt="Four channels at once"></p>
+
+<table>
+<tr>
+<td width="50%" valign="top" align="center">
+<b><a href="https://awdigital.pt/cockpit/">Cockpit</a></b><br>
+<img src="assets/screens/cockpit-home.webp" width="23%" alt="Cockpit home"> <img src="assets/screens/cockpit-fuel.webp" width="23%" alt="Fuel prices"> <img src="assets/screens/cockpit-manut.webp" width="23%" alt="Documents and deadlines"> <img src="assets/screens/cockpit-gastos.webp" width="23%" alt="Expenses">
+</td>
+<td width="50%" valign="top" align="center">
+<b><a href="https://awdigital.pt/onyx/">Onyx</a></b><br>
+<img src="assets/screens/onyx-home.webp" width="23%" alt="Onyx home"> <img src="assets/screens/onyx-budget.webp" width="23%" alt="Budget"> <img src="assets/screens/onyx-loans.webp" width="23%" alt="Loans"> <img src="assets/screens/onyx-docs.webp" width="23%" alt="Bills to pay">
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top" align="center">
+<b><a href="https://awdigital.pt/freezer/">Freezer</a></b><br>
+<img src="assets/screens/freezer-home.webp" width="30%" alt="Freezer spaces"> <img src="assets/screens/freezer-lista.webp" width="30%" alt="Stock with expiry dates"> <img src="assets/screens/freezer-add.webp" width="30%" alt="Adding an item">
+</td>
+<td width="50%" valign="top" align="center">
+<b><a href="https://awdigital.pt/tv-remote/">Comando TV</a></b><br>
+<img src="assets/screens/comandotv-remote.webp" width="30%" alt="Comando TV: phone remote with the TV screen"><br>
+<sub>Phone remote for Google TV, Android TV and Android boxes over Wi‑Fi, with the TV screen live on the phone.</sub>
+</td>
+</tr>
+</table>
+
+<p align="center"><sub>All screenshots use demo data.</sub></p>
+
 <h2 align="center">Websites for local businesses</h2>
 
 <table>
