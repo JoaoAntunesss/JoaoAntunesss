@@ -2,7 +2,7 @@
 
 <img src="assets/header.svg" alt="João Antunes · Computer Engineering student" width="100%">
 
-<p>Computer Engineering student in Portugal. I build Android apps, smart-TV tools and websites<br>for local businesses, and I care about how they look as much as how they work.</p>
+<p>Computer Engineering student in Portugal and founder of <a href="https://awdigital.pt/">AW</a>. I build Android apps, smart-TV tools<br>and websites for local businesses, and I care about how they look as much as how they work.</p>
 
 <h3>Languages</h3>
 
@@ -71,7 +71,7 @@ An **IPTV player** (formerly AntunesPlayer) for Android phones, **Google TV** an
 ### TV Debloat · design UNIQUE
 Turns an ad-filled **TCL Google TV** into a clean **Apple TV-style** home screen: reversible removal of ad and telemetry apps, a dock of favourite apps you choose and reorder with the remote (hold OK), a control panel, the live channel playing muted behind the menu or a **fireplace with sound**, and **split screen** with an HDMI input.
 
-**TVDebloat.exe** does it all for people who don't code: it finds the TV on the network, lets you pick the features and undoes everything with one button. **Comando TV** is the matching Android phone remote over Wi‑Fi.
+**TVDebloat.exe** does it all for people who don't code: it finds the TV on the network, lets you pick the features and undoes everything with one button. **Comando TV** is the matching Android phone remote over Wi‑Fi, and it also works with any Google TV or Android box.
 
 `Java` `C#` `Android TV` `ADB` `PowerShell`
 
@@ -89,11 +89,11 @@ Turns an ad-filled **TCL Google TV** into a clean **Apple TV-style** home screen
 <table>
 <tr>
 <td width="33%" valign="top" align="center">
-<img src="assets/ledgerly-mobile.png" alt="Onyx on a phone" height="300"><br>
+<img src="assets/onyx-phone.webp" alt="Onyx on a phone" height="300"><br>
 
 **[Onyx](https://github.com/JoaoAntunesss/ledgerly)**<br>
 <sub>Money manager for home and small business (formerly Ledgerly). Snap any invoice: the Portuguese tax QR code is read on the device and AI fills in the rest. Bills to pay, IRS deductions, warranties, subscriptions and loans. Local-first, with encrypted family sync.</sub><br><br>
-<a href="https://joaoantunesss.github.io/ledgerly/"><img src="https://img.shields.io/badge/Try_it-online-a65f1e?style=flat-square" alt="Try Onyx"></a>
+<a href="https://awdigital.pt/onyx/"><img src="https://img.shields.io/badge/See_it-online-c9a96a?style=flat-square" alt="Try Onyx"></a>
 
 </td>
 <td width="33%" valign="top" align="center">
@@ -148,7 +148,7 @@ Turns an ad-filled **TCL Google TV** into a clean **Apple TV-style** home screen
 <td width="50%" valign="top" align="center">
 <b><a href="https://awdigital.pt/tv-remote/">Comando TV</a></b><br>
 <img src="assets/screens/comandotv-remote.webp" width="30%" alt="Comando TV: phone remote with the TV screen"><br>
-<sub>Phone remote for Google TV, Android TV and Android boxes over Wi‑Fi, with the TV screen live on the phone.</sub>
+<sub>Phone remote for Google TV, Android TV and Android boxes over Wi‑Fi, with the TV screen live on the phone, shortcuts with the real app logos, several TVs and a sleep timer.</sub>
 </td>
 </tr>
 </table>
@@ -164,6 +164,7 @@ Turns an ad-filled **TCL Google TV** into a clean **Apple TV-style** home screen
 
 **[Template Studio](https://github.com/JoaoAntunesss/template-studio)**<br>
 <sub>Booking website for beauty salons: next free slot in real time, booking in three steps, a management panel and Telegram notices. Already running for real clients.</sub>
+<a href="https://studio.awdigital.pt/">Try it</a>
 
 </td>
 <td width="50%" valign="top">
@@ -171,16 +172,16 @@ Turns an ad-filled **TCL Google TV** into a clean **Apple TV-style** home screen
 
 **[Template Restaurant](https://github.com/JoaoAntunesss/Template-Restaurant)**<br>
 <sub>Restaurant site with a digital menu shaped like a book, opened from the table's QR code. The owner edits dishes and prices in a panel.</sub>
-<a href="https://joaoantunesss.github.io/Template-Restaurant/public/menu.html">Try the menu</a>
+<a href="https://restaurante.awdigital.pt/">Try it</a>
 
 </td>
 </tr>
 <tr>
 <td colspan="2" valign="top">
-<img src="https://raw.githubusercontent.com/JoaoAntunesss/JoaoAntunesss/main/assets/aw-site.jpg" alt="AW web studio, about me section" width="49%" align="right">
+<img src="assets/aw-site.jpg" alt="AW home page: laptop and phone with a booking site" width="49%" align="right">
 
 **[AW](https://github.com/JoaoAntunesss/aw)**<br>
-<sub>My small web studio for beauty salons, photographers, restaurants and other local businesses: careful, fast and accessible sites that I build and maintain. Clients follow their project in a client area with chat, documents and online payment, and maintenance is optional. Live client sites: <a href="https://beautystudio.pt">beautystudio.pt</a> and <a href="https://inesdigitalstudio.pt">inesdigitalstudio.pt</a>.</sub>
+<sub>My small web studio for beauty salons, photographers, restaurants and other local businesses: careful, fast and accessible sites that I build and maintain, and custom apps. A request takes three short steps, clients see the site before they pay, and follow their project in a client area with chat, documents and online payment, and maintenance is optional. Live client sites: <a href="https://beautystudio.pt">beautystudio.pt</a> and <a href="https://inesdigitalstudio.pt">inesdigitalstudio.pt</a>.</sub>
 <a href="https://awdigital.pt/">See the studio</a>
 
 </td>
@@ -227,7 +228,7 @@ Turns an ad-filled **TCL Google TV** into a clean **Apple TV-style** home screen
 
 **[Open Computer Engineering](https://github.com/JoaoAntunesss/open-computer-engineering)**<br>
 <sub>A complete, free computer engineering degree in Portuguese and English: 42 subjects and 378 written lessons with solved exercises and code you can run in the browser, a guided path, a study plan that lays out every week from your start date and pace (and exports to your calendar), and a circuit board that lights up as you learn, light SVG by default with an optional 3D version. Installs on a phone like an app. No build step.</sub>
-<a href="https://joaoantunesss.github.io/open-computer-engineering/">Open the course</a>
+<a href="https://engenharia.awdigital.pt/">Open the course</a>
 
 </td>
 <td width="50%" valign="top">
@@ -235,7 +236,7 @@ Turns an ad-filled **TCL Google TV** into a clean **Apple TV-style** home screen
 
 **[Open Basic Education](https://github.com/JoaoAntunesss/educacao-basica-aberta)**<br>
 <sub>A free guide to the Basic Education degree (180 ECTS): 35 subjects with topics, practical tasks and links to the national curriculum, plus a hand-drawn concept map in a school-notebook design. Portuguese and English.</sub>
-<a href="https://joaoantunesss.github.io/educacao-basica-aberta/">Open the guide</a>
+<a href="https://educacao.awdigital.pt/">Open the guide</a>
 
 </td>
 </tr>
