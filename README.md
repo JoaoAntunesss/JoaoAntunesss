@@ -48,13 +48,14 @@
 <td width="66%" valign="top">
 
 ### AWplayer
-An **IPTV player** (formerly AntunesPlayer) for Android phones, **Google TV** and the web, with **AWflix** inside: films and series organised like a streaming service, with a Top 10, a row per genre, My list, Continue watching and a next-episode countdown. Live TV has a guide grid with catch-up, number zapping and favourites in your own order. Bring your own Xtream login or M3U list.
+An **IPTV player** (formerly AntunesPlayer) for Android phones, **Google TV** and the web, with **AWflix** inside: films and series organised like a streaming service, with a Top 10, a row per genre, My list, Continue watching and a next-episode countdown. Live TV has a guide grid with catch-up, number zapping and favourites in your own order. Bring your own Xtream login or M3U list. Films and series start in English or Portuguese when the file has them, and a **0.5 MB version** brings live TV, films, series and subtitles to old Android 4.4 boxes.
 
 **Subtitles in every film and series**, found online in your languages and switched on by themselves, matched to the video's version (720p, 1080p, 4K). In a series the choice carries over to the next episodes. Google sign-in keeps playlists, favourites and progress in sync, and a TV signs in with a short code from the phone.
 
 `JavaScript` `hls.js` `mpegts.js` `Capacitor` `Electron` `Java` `Firebase` `Android TV`
 
 [![Download](https://img.shields.io/badge/Download-APK-2ea043?style=flat-square&logo=android&logoColor=white)](https://github.com/JoaoAntunesss/AntunesPlayer/releases/latest)
+[![Old boxes](https://img.shields.io/badge/Android_4.4-0.5_MB-6b7280?style=flat-square&logo=android&logoColor=white)](https://awdigital.pt/descarregar/?app=awplayer-antigo)
 [![Try it](https://img.shields.io/badge/Try_it-online-2fd8ff?style=flat-square&logo=googlechrome&logoColor=white)](https://player.awdigital.pt/)
 [![Code](https://img.shields.io/badge/View-code-181717?style=flat-square&logo=github)](https://github.com/JoaoAntunesss/AntunesPlayer)
 
@@ -89,7 +90,7 @@ Turns an ad-filled **TCL Google TV** into a clean **Apple TV-style** home screen
 <table>
 <tr>
 <td width="33%" valign="top" align="center">
-<img src="assets/onyx-phone.webp" alt="Onyx on a phone" height="300"><br>
+<img src="assets/screens/onyx-home.webp" alt="Onyx home: what is left this month" height="300"><br>
 
 **[Onyx](https://github.com/JoaoAntunesss/ledgerly)**<br>
 <sub>Money manager for home and small business (formerly Ledgerly). Snap any invoice: the Portuguese tax QR code is read on the device and AI fills in the rest. Bills to pay, IRS deductions, warranties, subscriptions and loans. Local-first, with encrypted family sync.</sub><br><br>
@@ -105,7 +106,7 @@ Turns an ad-filled **TCL Google TV** into a clean **Apple TV-style** home screen
 
 </td>
 <td width="33%" valign="top" align="center">
-<img src="assets/cockpit-prices.png" alt="Cockpit fuel price widget" height="300"><br>
+<img src="assets/screens/cockpit-home.webp" alt="Cockpit home: fuel consumption on a dial" height="300"><br>
 
 **[Cockpit](https://github.com/JoaoAntunesss/cockpit)**<br>
 <sub>Car logbook for Android: real fuel consumption, maintenance and deadline reminders, cost per km, fuel prices and EV chargers nearby, widgets. Colours follow the car's brand.</sub><br><br>
@@ -114,11 +115,41 @@ Turns an ad-filled **TCL Google TV** into a clean **Apple TV-style** home screen
 </td>
 </tr>
 <tr>
-<td colspan="3" valign="top">
+<td width="33%" valign="top" align="center">
+<img src="assets/screens/freezer-home.webp" alt="Freezer home: a chest freezer with what is inside" height="300"><br>
 
 **[Freezer](https://github.com/JoaoAntunesss/Freezer)**<br>
-<sub>Shared stock for the freezer, fridge and pantry, in Kotlin and Jetpack Compose with Firebase: expiry alerts, barcode scanning, items added by voice, shopping lists filled in from a photo of the receipt with AI, monthly menus and spending. Freezers and fridges are drawn with their baskets and shelves, and AI suggests recipes with what you already have, starting with what expires first. Updates itself from inside the app.</sub><br><br>
+<sub>Shared stock for the freezer, fridge and pantry, in Kotlin and Jetpack Compose with Firebase. Expiry alerts, barcode scanning, items added by voice, shopping lists filled in from a photo of the receipt, monthly menus, and recipes with what expires first.</sub><br><br>
 <a href="https://github.com/JoaoAntunesss/Freezer/releases/latest"><img src="https://img.shields.io/badge/Download-APK-2ea043?style=flat-square&logo=android&logoColor=white" alt="Download Freezer"></a>
+
+</td>
+<td width="33%" valign="top" align="center">
+<img src="assets/screens/comandotv-remote.webp" alt="Comando TV: phone remote" height="300"><br>
+
+**[Comando TV](https://github.com/JoaoAntunesss/TV-Remote-designUNIQUE)**<br>
+<sub>Phone remote for Google TV, Android TV and Android boxes over Wi‑Fi: the TV screen live on the phone, shortcuts with the real app logos, several TVs, routines and a sleep timer.</sub><br><br>
+<a href="https://github.com/JoaoAntunesss/TV-Remote-designUNIQUE/releases/latest"><img src="https://img.shields.io/badge/Download-APK-2ea043?style=flat-square&logo=android&logoColor=white" alt="Download Comando TV"></a>
+
+</td>
+<td width="33%" valign="top" align="center">
+<img src="assets/aw-turnos.webp" alt="AW Turnos: the week's shifts" width="100%"><br>
+
+**AW Turnos**<br>
+<sub>Shift planner for cafés, restaurants and shops. The owner builds the week, the team sees it on the phone and asks for swaps and holidays there.</sub><br><br>
+<a href="https://awdigital.pt/turnos/"><img src="https://img.shields.io/badge/Try_it-online-8fb0ff?style=flat-square" alt="Try AW Turnos"></a>
+
+</td>
+</tr>
+</table>
+
+<table>
+<tr>
+<td width="52%" valign="middle"><img src="assets/aw-runes.webp" alt="AW Runes tracker with sample data" width="100%"></td>
+<td width="48%" valign="top">
+
+**[AW Runes](https://github.com/JoaoAntunesss/rota)**<br>
+<sub>A light League of Legends companion for Windows, in test versions: runes and builds in champion select, a small in-game bar with the timers and gold to go, and a tracker that explains what changed in your last matches. In English and Portuguese.</sub><br><br>
+<a href="https://awdigital.pt/aw-runes/"><img src="https://img.shields.io/badge/See_it-online-4f7cff?style=flat-square" alt="See AW Runes"></a>
 
 </td>
 </tr>
@@ -133,7 +164,7 @@ Turns an ad-filled **TCL Google TV** into a clean **Apple TV-style** home screen
 <tr>
 <td width="50%" valign="top" align="center">
 <b><a href="https://awdigital.pt/cockpit/">Cockpit</a></b><br>
-<img src="assets/screens/cockpit-home.webp" width="23%" alt="Cockpit home"> <img src="assets/screens/cockpit-fuel.webp" width="23%" alt="Fuel prices"> <img src="assets/screens/cockpit-manut.webp" width="23%" alt="Documents and deadlines"> <img src="assets/screens/cockpit-gastos.webp" width="23%" alt="Expenses">
+<img src="assets/screens/cockpit-home.webp" width="23%" alt="Cockpit home"> <img src="assets/screens/cockpit-fuel.webp" width="23%" alt="Refuelling and fuel prices"> <img src="assets/screens/cockpit-manut.webp" width="23%" alt="Maintenance, documents and deadlines"> <img src="assets/screens/cockpit-gastos.webp" width="23%" alt="Expenses">
 </td>
 <td width="50%" valign="top" align="center">
 <b><a href="https://awdigital.pt/onyx/">Onyx</a></b><br>
@@ -141,14 +172,9 @@ Turns an ad-filled **TCL Google TV** into a clean **Apple TV-style** home screen
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top" align="center">
+<td colspan="2" valign="top" align="center">
 <b><a href="https://awdigital.pt/freezer/">Freezer</a></b><br>
-<img src="assets/screens/freezer-home.webp" width="30%" alt="Freezer spaces"> <img src="assets/screens/freezer-lista.webp" width="30%" alt="Stock with expiry dates"> <img src="assets/screens/freezer-add.webp" width="30%" alt="Adding an item">
-</td>
-<td width="50%" valign="top" align="center">
-<b><a href="https://awdigital.pt/tv-remote/">Comando TV</a></b><br>
-<img src="assets/screens/comandotv-remote.webp" width="30%" alt="Comando TV: phone remote with the TV screen"><br>
-<sub>Phone remote for Google TV, Android TV and Android boxes over Wi‑Fi, with the TV screen live on the phone, shortcuts with the real app logos, several TVs and a sleep timer.</sub>
+<img src="assets/screens/freezer-home.webp" width="15%" alt="Freezer spaces"> <img src="assets/screens/freezer-lista.webp" width="15%" alt="Stock by category, with expiry dates"> <img src="assets/screens/freezer-add.webp" width="15%" alt="Shopping list">
 </td>
 </tr>
 </table>
@@ -181,8 +207,31 @@ Turns an ad-filled **TCL Google TV** into a clean **Apple TV-style** home screen
 <img src="assets/aw-site.jpg" alt="AW home page: laptop and phone with a booking site" width="49%" align="right">
 
 **[AW](https://github.com/JoaoAntunesss/aw)**<br>
-<sub>My small web studio for beauty salons, photographers, restaurants and other local businesses: careful, fast and accessible sites that I build and maintain, and custom apps. A request takes three short steps, clients see the site before they pay, and follow their project in a client area with chat, documents and online payment, and maintenance is optional. Live client sites: <a href="https://beautystudio.pt">beautystudio.pt</a> and <a href="https://inesdigitalstudio.pt">inesdigitalstudio.pt</a>.</sub>
+<sub>My small web studio for beauty salons, photographers, restaurants and other local businesses: careful, fast and accessible sites that I build and maintain, and custom apps. A request takes three short steps, clients see the site before they pay, and follow their project in a client area with chat, documents and online payment, and maintenance is optional. Live client site: <a href="https://beautystudio.pt">beautystudio.pt</a>.</sub>
 <a href="https://awdigital.pt/">See the studio</a>
+
+</td>
+</tr>
+</table>
+
+<h2 align="center">Security</h2>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/aw-aegis.webp" alt="AW Aegis: every site and app around a 3D core" width="100%">
+
+**[AW Aegis](https://github.com/JoaoAntunesss/aw)**<br>
+<sub>Watches my sites and apps every ten minutes: do they open, is the page still ours, are the domain and certificate in date, is the app still signed with the right key. Telegram alerts, a private view for each client, and the week's data breaches and vulnerabilities explained in plain words.</sub>
+<a href="https://awdigital.pt/aegis/">Open Aegis</a>
+
+</td>
+<td width="50%" valign="top">
+<img src="assets/aw-academy.webp" alt="AW Academy home" width="100%">
+
+**[AW Academy](https://github.com/JoaoAntunesss/aw)**<br>
+<sub>A free ethical hacking course in Portuguese, from zero: theory, practice rooms with training targets, and a kit to test your own sites.</sub>
+<a href="https://awdigital.pt/academy/">Open the course</a>
 
 </td>
 </tr>
